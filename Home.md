@@ -32,5 +32,21 @@ Fonctions principales
 - retour
 
 Fonctions optionnelles
+- replay
+- multi
+- son
+- skin
+
 
 Questions ?
+
+
+
+
+
+
+
+
+
+
+
