@@ -36,11 +36,14 @@ Fonctions optionnelles
 - multi
 - son
 - skin
+- statistiques du joueur 
 
 
 Questions ?
 
-
+- Souhaitez vous nous imposer une Charte graphique / sonore ?
+- Est ce que l'ensemble des fonctionnalités proposées correspondent à vos besoins ? Avez vous des propositions ?
+- 
 
 
 
