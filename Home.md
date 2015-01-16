@@ -40,7 +40,7 @@ Fonctions optionnelles
 - skin
 - statistiques du joueur
 - mode fenetré et plein-écran
-
+- langues
 
 Questions ?
 
