@@ -3,7 +3,7 @@ Welcome to the Projet-L3-SPI wiki!
 un menu
 - jouer
  - login/anonyme
- - lvl -> taille
+ - lvl / taille
  - mode -> chrono, marathon, ...
 - h2p/tuto
 - score (fichier text)
@@ -11,22 +11,24 @@ un menu
    - lvl
    - joueurs
    - niveau
-- option
- - choix des touches
+- options
+ - choix des touches(pause ...)
  - sons
- - skin
+ - skins
 - crédits
 - quitter
+
 
 Fonctionnement du jeu
 3 règles + =>
 Changement couleur par click (gauche ou droit)
-acces options pendant jeu ?
+accès options pendant jeu ?
+
 
 Fonctions principales
 - menu
 - scores
-- sauvegarde(pause/reprise) de la partie ?
+- sauvegarde (pause / reprise) de la partie ?
 - timer
 - aide
 - retour
