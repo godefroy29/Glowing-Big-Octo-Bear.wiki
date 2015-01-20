@@ -11,6 +11,7 @@ V 0.1
 * Click gauche/droit
 * Détection fin du jeu
 
+
 V 0.2
 * Undo
 * Vérification erreurs
@@ -18,6 +19,7 @@ V 0.2
 * Save TXT
 * Statistique
 * Ecran find de game
+
 
 V 0.3
 * Hypothèse
