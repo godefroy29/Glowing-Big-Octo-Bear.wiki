@@ -1,7 +1,10 @@
 Utilisation de Ruby 1.9.3, GTK2 et YAML2?
 
+
 V 0.1
+
 ->Template/Visuel
+
 ->Takuzu
 * Rapide
 * Integration du TXT
