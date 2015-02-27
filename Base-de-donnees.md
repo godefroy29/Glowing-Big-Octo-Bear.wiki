@@ -1,3 +1,9 @@
+## Adresse Bdd
+Adresse: vps120906.ovh.net/phpmyadmin
+Nom: projetspi
+MdP: projetspi
+BdD: projetspi
+
 ## MR
 Grille (id_grille, difficulte, taille, base, solution) PK => id_grille
 
