@@ -1,7 +1,10 @@
 ## Adresse Bdd
 Adresse: vps120906.ovh.net/phpmyadmin
+
 Nom: projetspi
+
 MdP: projetspi
+
 BdD: projetspi
 
 ## MR
